@@ -44,7 +44,8 @@
   <p>This is kept in the app's own private storage on your device. It is not uploaded and no one else can read it. "Clear study data" in Profile deletes your attempts, bookmarks and any mock in progress. Uninstalling the app removes everything.</p>
 
   <h2>No network requests</h2>
-  <p>The app itself makes no network request. It does not fetch content, send your data or check for updates. The Android framework declares the internet permission in every app built with it; this app makes no use of it.</p>
+  <p>The app itself makes no network request. It does not fetch content, send your data or check for updates. The app's Android manifest includes the internet permission because the app framework adds it by default; the app does not use it.</p>
+  <p>If a future version downloads question packs, it will fetch them from a static host that sees only the request itself and nothing about the user, and this policy will be updated before that ships.</p>
 
   <h2>Links to outside pages</h2>
   <p>Some exam screens cite the official admission notice a paper is based on. Tapping the citation opens that page in your phone's browser, outside the app. That is a normal web visit made by your own browser, not by the app: the site you open, such as a university notice page, sees the request your browser makes, the way it would for any link you tap. From that point the site's own privacy policy applies, not this one. The app sends nothing to that site itself and does not track what you open.</p>
